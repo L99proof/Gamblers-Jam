@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://b06x80nmphtka"]
+
+[ext_resource type="Script" uid="uid://dnkqamt7owohw" path="res://scripts/menu.gd" id="1_vjb58"]
+[ext_resource type="Texture2D" uid="uid://bq0reokrlxfy0" path="res://images/gamble.png" id="2_con2f"]
+
+[node name="Menu" type="Node2D" unique_id=1403684801]
+script = ExtResource("1_vjb58")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=908344190]
+anchor_mode = 0
+
+[node name="Button" type="Button" parent="." unique_id=1349460554]
+offset_left = 86.0
+offset_top = 60.0
+offset_right = 502.0
+offset_bottom = 190.0
+theme_override_font_sizes/font_size = 128
+text = "START"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=751447883]
+offset_left = 643.0
+offset_top = 2.0
+offset_right = 1153.0
+offset_bottom = 651.0
+texture = ExtResource("2_con2f")
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
