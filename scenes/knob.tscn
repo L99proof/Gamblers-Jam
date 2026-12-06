@@ -1,0 +1,390 @@
+[gd_scene format=3 uid="uid://6esmbuip3yg7"]
+
+[ext_resource type="Script" uid="uid://ewp006vln5h2" path="res://scenes/knob.gd" id="1_6f5qt"]
+[ext_resource type="Texture2D" uid="uid://dk5ygnli7tj3j" path="res://icon.svg" id="1_j686r"]
+
+[sub_resource type="Animation" id="Animation_6f5qt"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer/knobles:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("1_j686r")]
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("11:modulate:a")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 36.5, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 5)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("AnimationPlayer/knobles:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-0.23212878, -0.0005, 0, 0.0005, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("11:modulate:r")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("11:modulate:g")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/5/type = "bezier"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("11:modulate:b")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_6a2i3"]
+resource_name = "eight to nine"
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer/knobles:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(3.2375858, -0.25, 0, 0.25, 0, 3.8048177, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+
+[sub_resource type="Animation" id="Animation_pipaf"]
+resource_name = "eleven appear"
+length = 5.0
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("11:modulate:r")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 5)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("11:modulate:g")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 5)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("11:modulate:b")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 5)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("11:modulate:a")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 5)
+}
+
+[sub_resource type="Animation" id="Animation_b63jm"]
+resource_name = "five to six"
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer/knobles:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(1.4189527, -0.25, 0, 0.25, 0, 2.0804324, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+
+[sub_resource type="Animation" id="Animation_dtvsb"]
+resource_name = "four to five"
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer/knobles:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(1.0890855, -0.25, 0, 0.25, 0, 1.4189527, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+
+[sub_resource type="Animation" id="Animation_fbrrm"]
+resource_name = "nine to ten"
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer/knobles:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(3.8048177, -0.25, 0, 0.25, 0, 4.4331365, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+
+[sub_resource type="Animation" id="Animation_vs0jo"]
+resource_name = "one to two"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer/knobles:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("1_j686r")]
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimationPlayer/knobles:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 1),
+"points": PackedFloat32Array(-0.23212878, -0.0005, 0, 0.0005, 0, 0.09773844, 0, 0, 0, 0),
+"times": PackedFloat32Array(0.001, 1)
+}
+
+[sub_resource type="Animation" id="Animation_kvu2h"]
+resource_name = "seven to eight"
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer/knobles:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(2.7419124, -0.25, 0, 0.25, 0, 3.2375858, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+
+[sub_resource type="Animation" id="Animation_5dilu"]
+resource_name = "six to seven"
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer/knobles:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(2.0804324, -0.25, 0, 0.25, 0, 2.7419124, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+
+[sub_resource type="Animation" id="Animation_4f5cl"]
+resource_name = "ten to ELEVEN"
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer/knobles:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(4.4331365, -0.25, 0, 0.25, 0, 4.9288096, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+
+[sub_resource type="Animation" id="Animation_i30dv"]
+resource_name = "three to four"
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer/knobles:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(0.5934119, -0.25, 0, 0.25, 0, 1.0890855, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+
+[sub_resource type="Animation" id="Animation_cchv0"]
+resource_name = "two to three"
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer/knobles:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(0.09773844, -0.25, 0, 0.25, 0, 0.5934119, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_yehq1"]
+_data = {
+&"RESET": SubResource("Animation_6f5qt"),
+&"eight to nine": SubResource("Animation_6a2i3"),
+&"eleven appear": SubResource("Animation_pipaf"),
+&"five to six": SubResource("Animation_b63jm"),
+&"four to five": SubResource("Animation_dtvsb"),
+&"nine to ten": SubResource("Animation_fbrrm"),
+&"one to two": SubResource("Animation_vs0jo"),
+&"seven to eight": SubResource("Animation_kvu2h"),
+&"six to seven": SubResource("Animation_5dilu"),
+&"ten to ELEVEN": SubResource("Animation_4f5cl"),
+&"three to four": SubResource("Animation_i30dv"),
+&"two to three": SubResource("Animation_cchv0")
+}
+
+[node name="knob" type="Node2D" unique_id=1743196941]
+script = ExtResource("1_6f5qt")
+
+[node name="1" type="Label" parent="." unique_id=1137761850]
+offset_left = -114.0
+offset_top = -81.0
+offset_right = -93.0
+offset_bottom = -36.0
+theme_override_font_sizes/font_size = 32
+text = "1"
+
+[node name="7" type="Label" parent="." unique_id=1635840193]
+offset_left = 100.0
+offset_top = 14.0
+offset_right = 121.0
+offset_bottom = 59.0
+theme_override_font_sizes/font_size = 32
+text = "7"
+
+[node name="8" type="Label" parent="." unique_id=92664311]
+offset_left = 64.0
+offset_top = 80.0
+offset_right = 85.0
+offset_bottom = 125.0
+theme_override_font_sizes/font_size = 32
+text = "8"
+
+[node name="9" type="Label" parent="." unique_id=420553004]
+offset_left = 3.0
+offset_top = 96.0
+offset_right = 24.0
+offset_bottom = 141.0
+theme_override_font_sizes/font_size = 32
+text = "9"
+
+[node name="11" type="Label" parent="." unique_id=1592398005]
+modulate = Color(1, 1, 1, 0)
+offset_left = -117.0
+offset_top = 29.0
+offset_right = -80.0
+offset_bottom = 74.0
+theme_override_font_sizes/font_size = 32
+text = "11"
+
+[node name="10" type="Label" parent="." unique_id=771408281]
+offset_left = -72.0
+offset_top = 81.0
+offset_right = -35.0
+offset_bottom = 126.0
+theme_override_font_sizes/font_size = 32
+text = "10"
+
+[node name="2" type="Label" parent="." unique_id=882023347]
+offset_left = -81.0
+offset_top = -131.0
+offset_right = -60.0
+offset_bottom = -86.0
+theme_override_font_sizes/font_size = 32
+text = "2"
+
+[node name="3" type="Label" parent="." unique_id=453264828]
+offset_left = -32.0
+offset_top = -146.0
+offset_right = -11.0
+offset_bottom = -101.0
+theme_override_font_sizes/font_size = 32
+text = "3"
+
+[node name="4" type="Label" parent="." unique_id=1479472263]
+offset_left = 20.0
+offset_top = -146.0
+offset_right = 41.0
+offset_bottom = -101.0
+theme_override_font_sizes/font_size = 32
+text = "4"
+
+[node name="5" type="Label" parent="." unique_id=2011334021]
+offset_left = 67.0
+offset_top = -110.0
+offset_right = 88.0
+offset_bottom = -65.0
+theme_override_font_sizes/font_size = 32
+text = "5"
+
+[node name="6" type="Label" parent="." unique_id=1575131413]
+offset_left = 100.0
+offset_top = -55.0
+offset_right = 118.0
+offset_bottom = -10.0
+theme_override_font_sizes/font_size = 32
+text = "6"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1963414371]
+libraries/ = SubResource("AnimationLibrary_yehq1")
+autoplay = &"RESET"
+
+[node name="knobles" type="Sprite2D" parent="AnimationPlayer" unique_id=1075394909]
+rotation = -0.23212878
+texture = ExtResource("1_j686r")
