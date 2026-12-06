@@ -1,3 +1,26 @@
 [gd_scene format=3 uid="uid://doha1s4rulesf"]
 
+[ext_resource type="Texture2D" uid="uid://dk5ygnli7tj3j" path="res://icon.svg" id="1_nnsk1"]
+[ext_resource type="PackedScene" uid="uid://cbl6eujxho3mv" path="res://scenes/himothy.tscn" id="2_rwgxs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vddbn"]
+size = Vector2(351, 20)
+
 [node name="world" type="Node2D" unique_id=1094876306]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1736557709]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1841777502]
+position = Vector2(-0.5, 35)
+shape = SubResource("RectangleShape2D_vddbn")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D/CollisionShape2D" unique_id=1332374932]
+position = Vector2(-0.5, 0.4999981)
+scale = Vector2(2.734375, 0.16406247)
+texture = ExtResource("1_nnsk1")
+
+[node name="Himothy" parent="." unique_id=1504645289 instance=ExtResource("2_rwgxs")]
+position = Vector2(-1, -6)
+
+[node name="Camera2D" type="Camera2D" parent="Himothy" unique_id=880214716]
+zoom = Vector2(3, 3)
