@@ -1,12 +1,17 @@
 [gd_scene format=3 uid="uid://doha1s4rulesf"]
 
+[ext_resource type="Script" uid="uid://c13qkrdwqtfee" path="res://scripts/world.gd" id="1_4wyf3"]
 [ext_resource type="Texture2D" uid="uid://dk5ygnli7tj3j" path="res://icon.svg" id="1_nnsk1"]
 [ext_resource type="PackedScene" uid="uid://cbl6eujxho3mv" path="res://scenes/himothy.tscn" id="2_rwgxs"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vddbn"]
 size = Vector2(351, 20)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tv4mw"]
+size = Vector2(36, 55)
+
 [node name="world" type="Node2D" unique_id=1094876306]
+script = ExtResource("1_4wyf3")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1736557709]
 
@@ -24,3 +29,17 @@ position = Vector2(-1, -6)
 
 [node name="Camera2D" type="Camera2D" parent="Himothy" unique_id=880214716]
 zoom = Vector2(3, 3)
+
+[node name="exit1" type="Area2D" parent="." unique_id=1499445909]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="exit1" unique_id=1543833403]
+position = Vector2(157, -4.5)
+shape = SubResource("RectangleShape2D_tv4mw")
+
+[node name="Sprite2D" type="Sprite2D" parent="exit1" unique_id=2038578324]
+modulate = Color(0, 0.003921569, 1, 1)
+position = Vector2(157, -4.5000005)
+scale = Vector2(0.28125, 0.42968747)
+texture = ExtResource("1_nnsk1")
+
+[connection signal="body_entered" from="exit1" to="." method="_on_exit_1_body_entered"]

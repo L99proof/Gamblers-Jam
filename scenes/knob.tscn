@@ -388,3 +388,5 @@ autoplay = &"RESET"
 [node name="knobles" type="Sprite2D" parent="AnimationPlayer" unique_id=1075394909]
 rotation = -0.23212878
 texture = ExtResource("1_j686r")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=885360193]
