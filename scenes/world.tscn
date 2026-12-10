@@ -42,4 +42,32 @@ position = Vector2(157, -4.5000005)
 scale = Vector2(0.28125, 0.42968747)
 texture = ExtResource("1_nnsk1")
 
+[node name="exit2" type="Area2D" parent="." unique_id=1660267107]
+position = Vector2(0, -56)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="exit2" unique_id=2058285255]
+position = Vector2(157, -4.5)
+shape = SubResource("RectangleShape2D_tv4mw")
+
+[node name="Sprite2D" type="Sprite2D" parent="exit2" unique_id=1492778639]
+modulate = Color(0, 0.003921569, 1, 1)
+position = Vector2(157, -4.5000005)
+scale = Vector2(0.28125, 0.42968747)
+texture = ExtResource("1_nnsk1")
+
+[node name="enter1" type="Area2D" parent="." unique_id=1623662890]
+position = Vector2(-315, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="enter1" unique_id=1448662121]
+position = Vector2(157, -4.5)
+shape = SubResource("RectangleShape2D_tv4mw")
+
+[node name="Sprite2D" type="Sprite2D" parent="enter1" unique_id=753048601]
+modulate = Color(1, 0, 0.12156863, 1)
+position = Vector2(157, -4.5000005)
+scale = Vector2(0.28125, 0.42968747)
+texture = ExtResource("1_nnsk1")
+
 [connection signal="body_entered" from="exit1" to="." method="_on_exit_1_body_entered"]
+[connection signal="body_entered" from="exit2" to="." method="_on_exit_2_body_entered"]
+[connection signal="body_entered" from="enter1" to="." method="_on_enter_1_body_entered"]

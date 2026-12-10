@@ -1,7 +1,7 @@
 extends Node
 
 var exit_num = 0 #this is the last exit entered
-
+var ent_num = 0 #this is the last enterance entered
 
 
 # Called when the node enters the scene tree for the first time.

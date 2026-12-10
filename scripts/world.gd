@@ -16,3 +16,15 @@ func _on_exit_1_body_entered(body: Node2D) -> void:
 	if body == get_node("Himothy"):
 		Globals.exit_num = 1
 		get_tree().call_deferred("change_scene_to_file","res://scenes/knob.tscn")
+
+
+func _on_exit_2_body_entered(body: Node2D) -> void:
+	if body == get_node("Himothy"):
+		Globals.exit_num = 2
+		get_tree().call_deferred("change_scene_to_file","res://scenes/knob.tscn")
+
+
+func _on_enter_1_body_entered(body: Node2D) -> void:
+	if body == get_node("Himothy"):
+		Globals.ent_num = 1
+		get_tree().call_deferred("change_scene_to_file","res://scenes/knob.tscn")

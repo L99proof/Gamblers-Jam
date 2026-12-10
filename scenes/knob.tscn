@@ -383,7 +383,6 @@ text = "6"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1963414371]
 libraries/ = SubResource("AnimationLibrary_yehq1")
-autoplay = &"RESET"
 
 [node name="knobles" type="Sprite2D" parent="AnimationPlayer" unique_id=1075394909]
 rotation = -0.23212878
