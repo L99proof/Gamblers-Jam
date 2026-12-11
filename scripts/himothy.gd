@@ -4,6 +4,19 @@ extends CharacterBody2D
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
 @onready var audio_stream_player: AudioStreamPlayer = $AudioStreamPlayer
+@onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
+
+
+func animate():
+	if (velocity.x == 0 && velocity.y == 0):
+		animated_sprite.play("idle")
+	if (velocity.y < 0):
+		animated_sprite.play("idle")
+	if (velocity.y > 0):
+		animated_sprite.play("idle")
+	if ((velocity.x < 0 or velocity.x > 0) and (velocity.y ==0)):
+		animated_sprite.play("orangeAnim")
+
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -24,3 +37,4 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 
 	move_and_slide()
+	animate()
