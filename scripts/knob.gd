@@ -15,8 +15,24 @@ func _process(delta: float) -> void:
 	pass
 
 func _exit_entered():
-	if (Globals.exit_num == 2) or (Globals.ent_num == 1):
+	if Globals.exit_num == 2:
 		knobles.rotation_degrees = 5.6
+	if Globals.exit_num == 3:
+		knobles.rotation_degrees = 34.0
+	if Globals.exit_num == 4:
+		knobles.rotation_degrees = 62.4
+	if Globals.exit_num == 5:
+		knobles.rotation_degrees = 81.3
+	if Globals.exit_num == 6:
+		knobles.rotation_degrees = 119.2
+	if Globals.exit_num == 7:
+		knobles.rotation_degrees = 157.1
+	if Globals.exit_num == 8:
+		knobles.rotation_degrees = 185.5
+	if Globals.exit_num == 9:
+		knobles.rotation_degrees = 218.0
+	if Globals.exit_num == 10:
+		knobles.rotation_degrees = 254.0
 	timer.start()
 
 #sets animation based one door num after 1 sec
@@ -41,13 +57,6 @@ func _on_timer_timeout() -> void:
 		animation_player.play("nine to ten")
 	if Globals.exit_num == 10:
 		animation_player.play("ten to ELEVEN")
-
-
-	elif Globals.exit_num == 2:
-		animation_player.play("two to three")
-	elif Globals.ent_num == 1:
-		animation_player.play_backwards("one to two")
-	Globals.ent_num = 0
 	Globals.exit_num = 0
 
 
