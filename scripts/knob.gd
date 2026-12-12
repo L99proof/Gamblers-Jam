@@ -43,31 +43,40 @@ func _on_timer_timeout() -> void:
 		Globals.spawny = 2031
 	if Globals.exit_num == 2:
 		animation_player.play("two to three")
-		
+		Globals.spawnx = 1709
+		Globals.spawny = 904
 	if Globals.exit_num == 3:
 		animation_player.play("three to four")
-		
+		#Globals.spawnx = 1228
+		#Globals.spawny = 2031
 	if Globals.exit_num == 4:
 		animation_player.play("four to five")
-		
+		#Globals.spawnx = 1228
+		#Globals.spawny = 2031
 	if Globals.exit_num == 5:
 		animation_player.play("five to six")
-		
+		#Globals.spawnx = 1228
+		#Globals.spawny = 2031
 	if Globals.exit_num == 6:
 		animation_player.play("six to seven")
-		
+		#Globals.spawnx = 1228
+		#Globals.spawny = 2031
 	if Globals.exit_num == 7:
 		animation_player.play("seven to eight")
-		
+		#Globals.spawnx = 1228
+		#Globals.spawny = 2031
 	if Globals.exit_num == 8:
 		animation_player.play("eight to nine")
-		
+		#Globals.spawnx = 1228
+		#Globals.spawny = 2031
 	if Globals.exit_num == 9:
 		animation_player.play("nine to ten")
-		
+		#Globals.spawnx = 1228
+		#Globals.spawny = 2031
 	if Globals.exit_num == 10:
+		#Globals.spawnx = 1228
+		#Globals.spawny = 2031
 		animation_player.play("ten to ELEVEN")
-		
 	Globals.exit_num = 0
 
 
