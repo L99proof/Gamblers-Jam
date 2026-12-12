@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://beiacq3v42ej5"]
 
-[ext_resource type="Script" uid="uid://dibuss3v4wymg" path="res://scenes/door.gd" id="1_uvdjg"]
+[ext_resource type="Script" uid="uid://dibuss3v4wymg" path="res://scripts/door.gd" id="1_uvdjg"]
 [ext_resource type="Texture2D" uid="uid://dq4s2hrvaevlo" path="res://images/door.png" id="2_83dcw"]
 [ext_resource type="LabelSettings" uid="uid://bwhxce4s5a7tq" path="res://otherstuff/door_label.tres" id="3_83dcw"]
 
