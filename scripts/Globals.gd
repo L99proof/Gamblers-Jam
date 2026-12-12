@@ -4,6 +4,8 @@ var exit_num = 0 #this is the last exit entered
 var ent_num = 0 #this is the last enterance entered
 var can_jump = false #double jump
 var dash_enabled: bool = false
+var spawnx = 0.0
+var spawny = 0.0
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass
