@@ -6,7 +6,6 @@ const DASH_SPEED = 750.0
 const DASH_TIME = 0.15
 const DASH_COOLDOWN = 0.35 
 
-@export var dash_enabled: bool = true   
 
 @onready var audio_stream_player: AudioStreamPlayer = $AudioStreamPlayer
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
@@ -55,7 +54,7 @@ func _physics_process(delta: float) -> void:
 	if direction:
 		facing = signf(direction)
 
-	if dash_enabled and dash_time_left <= 0.0 and dash_cooldown_left <= 0.0 \
+	if Globals.dash_enabled and dash_time_left <= 0.0 and dash_cooldown_left <= 0.0 \
 			and Input.is_action_just_pressed("dash") and (is_on_floor() or can_air_dash):
 		if not is_on_floor():
 			can_air_dash = false          # one dash per time in the air
