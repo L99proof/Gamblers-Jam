@@ -49,6 +49,7 @@ func _physics_process(delta: float) -> void:
 	dash_cooldown_left = maxf(0.0, dash_cooldown_left - delta)
 	if is_on_floor():
 		can_air_dash = true
+		jump_count = 1
 
 	var direction := Input.get_axis("ui_left", "ui_right")
 	if direction:

@@ -4,8 +4,8 @@ const Knob = preload("uid://ewp006vln5h2")
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	himothy.position.x = Globals.spawnx
-	himothy.position.y = Globals.spawny
+	#himothy.position.x = Globals.spawnx
+	#himothy.position.y = Globals.spawny
 	pass
 
 
