@@ -1,5 +1,5 @@
 # Gamblers-Jam
-this is a game for the 2026 mfgs gamblers jam and was made in 7 weeks
+this is a game for the 2026 mfg gamblers jam and was made in 7 weeks
 
 in this you are an explorer searching through a collapsing building 
 
