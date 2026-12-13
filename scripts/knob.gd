@@ -74,15 +74,18 @@ func _on_timer_timeout() -> void:
 		Globals.spawnx = 1576.0
 		Globals.spawny = -3184.0
 	if Globals.exit_num == 10:
-		#Globals.spawnx = 1228
-		#Globals.spawny = 2031
-		animation_player.play("ten to ELEVEN")
+		Globals.spawnx = 4296.0
+		Globals.spawny = 1743.0
+		
+		animation_player.play("eleven appear")
 	Globals.exit_num = 0
 
 
 func _on_animation_player_animation_finished(anim_name: StringName) -> void:
-	if anim_name != "RESET":
+	if anim_name != "RESET" and anim_name != "eleven appear":
 		leave_timer.start()
+	if anim_name == "eleven appear":
+		animation_player.play("ten to ELEVEN")
 
 
 func _on_leave_timer_timeout() -> void:
