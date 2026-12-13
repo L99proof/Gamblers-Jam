@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://dpe8xm355kbh1"]
 
-[ext_resource type="Texture2D" uid="uid://bq0reokrlxfy0" path="res://images/gamble.png" id="1_ch3xq"]
+[ext_resource type="Texture2D" uid="uid://dlg0dfsw74eh5" path="res://images/untitled12_2.png" id="1_5s5n4"]
 [ext_resource type="Script" uid="uid://ywhutp58tt6a" path="res://scripts/dash_gem.gd" id="2_5s5n4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vddbn"]
-size = Vector2(480.00006, 600.0001)
+size = Vector2(40.00003, 40.00003)
 
 [sub_resource type="Animation" id="Animation_5s5n4"]
 length = 0.001
@@ -18,7 +18,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(0.05, 0.05)]
+"values": [Vector2(2, 2)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -45,7 +45,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 1),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Vector2(0.05, 0.05), Vector2(1e-05, 1e-05)]
+"values": [Vector2(2, 2), Vector2(1e-05, 1e-05)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -67,16 +67,16 @@ _data = {
 }
 
 [node name="dash_gem" type="Sprite2D" unique_id=153883610]
-modulate = Color(1, 0.23754475, 0.99572855, 1)
-scale = Vector2(0.05, 0.05)
-texture = ExtResource("1_ch3xq")
+texture_filter = 1
+scale = Vector2(2, 2)
+texture = ExtResource("1_5s5n4")
 script = ExtResource("2_5s5n4")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=956067653]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1069204813]
-position = Vector2(1.1920927e-05, 1.9073483e-05)
-scale = Vector2(0.99999976, 0.99999976)
+position = Vector2(-9.53674e-06, 0)
+scale = Vector2(0.9999995, 0.9999995)
 shape = SubResource("RectangleShape2D_vddbn")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1854091661]

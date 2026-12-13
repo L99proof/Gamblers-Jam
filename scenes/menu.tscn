@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://b06x80nmphtka"]
 
 [ext_resource type="Script" uid="uid://dnkqamt7owohw" path="res://scripts/menu.gd" id="1_vjb58"]
+[ext_resource type="Script" uid="uid://dcn21jjt0s6ht" path="res://scenes/button_3.gd" id="2_4ytvr"]
 [ext_resource type="Texture2D" uid="uid://bq0reokrlxfy0" path="res://images/gamble.png" id="2_con2f"]
 [ext_resource type="Texture2D" uid="uid://dl0ct6srt1o20" path="res://images/brick.png" id="3_mhnvy"]
 [ext_resource type="Texture2D" uid="uid://nojiv7ljkr0r" path="res://images/background.png" id="4_4ytvr"]
@@ -60,6 +61,23 @@ outline_color = Color(0.011764706, 0.011764706, 0.011764706, 1)
 [node name="Menu" type="Node2D" unique_id=1403684801]
 script = ExtResource("1_vjb58")
 
+[node name="Button3" type="Button" parent="." unique_id=2109348514]
+offset_left = 235.99998
+offset_top = 211.99997
+offset_right = 962.0
+offset_bottom = 394.99997
+scale = Vector2(0.17, 0.17)
+theme_override_font_sizes/font_size = 128
+text = "Mute Music"
+autowrap_trim_flags = 0
+script = ExtResource("2_4ytvr")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=751447883]
+offset_left = 642.0
+offset_right = 1152.0
+offset_bottom = 649.0
+texture = ExtResource("2_con2f")
+
 [node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=217484655]
 z_index = -100
 texture_filter = 1
@@ -86,21 +104,16 @@ text = "Start"
 [node name="Camera2D" type="Camera2D" parent="." unique_id=908344190]
 anchor_mode = 0
 
-[node name="TextureRect" type="TextureRect" parent="." unique_id=751447883]
-offset_left = 642.0
-offset_right = 1152.0
-offset_bottom = 649.0
-texture = ExtResource("2_con2f")
-
 [node name="Label" type="Label" parent="." unique_id=940914484]
 offset_left = 35.0
 offset_top = 80.0
 offset_right = 580.0
 offset_bottom = 239.0
-text = "GAME NAME"
+text = "Ruined"
 label_settings = SubResource("LabelSettings_qgddc")
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
