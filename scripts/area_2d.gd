@@ -14,7 +14,6 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "Himothy":
-		print("gisldkfjhs")
 		movingwall_4.position.x = 3280.0
 		movingwall_4.position.y = -1290.0
 		animation_player.play("movin4")

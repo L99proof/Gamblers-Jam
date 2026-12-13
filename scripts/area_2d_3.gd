@@ -1,6 +1,7 @@
 extends Area2D
-@onready var animation_player: AnimationPlayer = $"../movingStuff/movingwall5/AnimationPlayer"
 
+@onready var movingwall_5: AnimatableBody2D = $"../movingStuff/movingwall5"
+@onready var animation_player: AnimationPlayer = $"../movingStuff/movingwall5/AnimationPlayer"
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -14,5 +15,5 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "Himothy":
-		animation_player.play("nonstopmovin")
+		animation_player.play("endmovin")
 		self.queue_free()
