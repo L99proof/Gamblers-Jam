@@ -47,8 +47,8 @@ func _on_timer_timeout() -> void:
 		Globals.spawny = 904
 	if Globals.exit_num == 3:
 		animation_player.play("three to four")
-		#Globals.spawnx = 1228
-		#Globals.spawny = 2031
+		Globals.spawnx = 1615
+		Globals.spawny = 90
 	if Globals.exit_num == 4:
 		animation_player.play("four to five")
 		#Globals.spawnx = 1228

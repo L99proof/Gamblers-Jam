@@ -6,6 +6,7 @@ const Knob = preload("uid://ewp006vln5h2")
 func _ready() -> void:
 	himothy.position.x = Globals.spawnx
 	himothy.position.y = Globals.spawny
+	pass
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
