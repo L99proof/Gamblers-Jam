@@ -2,5 +2,6 @@
 
 [resource]
 font_size = 10
+font_color = Color(0.5649617, 0.5649616, 0.5649616, 1)
 outline_size = 1
 outline_color = Color(0.012617188, 0.012617188, 0.012617188, 1)

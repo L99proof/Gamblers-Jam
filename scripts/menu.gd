@@ -14,8 +14,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
-
-
+ 
 func _on_button_pressed() -> void:
 	Music.stream = MUSIC_1
 	Music.pitch_scale = 1
@@ -30,3 +29,6 @@ func _on_button_2_pressed():
 	Music.volume_db = 0
 	Music.play()
 	get_tree().change_scene_to_file("res://scenes/tutorial.tscn")
+
+func _on_button_3_pressed():
+	AudioServer.set_bus_mute(0, true)
