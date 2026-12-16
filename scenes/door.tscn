@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://beiacq3v42ej5"]
+
+[ext_resource type="Script" uid="uid://dibuss3v4wymg" path="res://scripts/door.gd" id="1_uvdjg"]
+[ext_resource type="Texture2D" uid="uid://cy1dk60cxqcct" path="res://images/untitled8.png" id="2_83dcw"]
+[ext_resource type="LabelSettings" uid="uid://bwhxce4s5a7tq" path="res://otherstuff/door_label.tres" id="3_83dcw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hpvv5"]
+size = Vector2(24, 48)
+
+[node name="door" type="Area2D" unique_id=482660499]
+script = ExtResource("1_uvdjg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=282060937]
+shape = SubResource("RectangleShape2D_hpvv5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=442551595]
+texture_filter = 1
+scale = Vector2(0.75000024, 0.75000024)
+texture = ExtResource("2_83dcw")
+
+[node name="Label" type="Label" parent="." unique_id=941034755]
+texture_filter = 3
+offset_left = -7.0
+offset_top = -21.0
+offset_right = 279.0
+offset_bottom = -7.0
+text = "D#"
+label_settings = ExtResource("3_83dcw")
+metadata/_edit_use_anchors_ = true

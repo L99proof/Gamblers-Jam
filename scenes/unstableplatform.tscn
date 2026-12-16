@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://crdmrft5ht3q5"]
+
+[ext_resource type="Script" uid="uid://d3l7tc1i22qbr" path="res://scripts/unstableplatform.gd" id="1_b6ibs"]
+[ext_resource type="Texture2D" uid="uid://bq0reokrlxfy0" path="res://images/gamble.png" id="2_twm5s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2jueg"]
+size = Vector2(58, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x1m55"]
+size = Vector2(56, 35)
+
+[sub_resource type="Animation" id="Animation_3owqx"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_1vuqn"]
+resource_name = "shake"
+length = 0.2
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(2, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dm6rt"]
+_data = {
+&"RESET": SubResource("Animation_3owqx"),
+&"shake": SubResource("Animation_1vuqn")
+}
+
+[node name="unstableplatform" type="AnimatableBody2D" unique_id=1024138835]
+script = ExtResource("1_b6ibs")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=402219830]
+shape = SubResource("RectangleShape2D_2jueg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=927342164]
+scale = Vector2(0.113890775, 0.032864623)
+texture = ExtResource("2_twm5s")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=811191530]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=627050096]
+position = Vector2(0, -7.5)
+shape = SubResource("RectangleShape2D_x1m55")
+
+[node name="Timer" type="Timer" parent="." unique_id=1244240138]
+one_shot = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=749437012]
+libraries/ = SubResource("AnimationLibrary_dm6rt")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
